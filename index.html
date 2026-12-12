@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10172a" />
+  <meta name="description" content="Dev Learning - CCE 2 માટે ગુજરાતી MCQ મોક ટેસ્ટ પ્રેક્ટિસ." />
+  <title>Dev Learning | CCE 2 Mock Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="homeBrand"><span class="brand-mark">D</span><span>DEV <b>LEARNING</b><small>CCE 2 EXAM PREPARATION</small></span></a>
+    <div class="top-actions"><span class="source-pill"><i></i> PDF આધારિત પ્રશ્નબેંક</span><button class="ghost-btn" id="adminEntryBtn">Admin</button><button class="ghost-btn" id="homeBtn">હોમ</button></div>
+  </header>
+  <main class="shell">
+    <section id="loginView" class="login-wrap">
+      <form id="loginForm" class="login-card">
+        <div class="login-mark">D</div>
+        <span class="eyebrow">DEV LEARNING • PRACTICE ACCESS</span>
+        <h1>લૉગિન કરો</h1>
+        <p>CCE 2 મોક ટેસ્ટ શરૂ કરવા તમારી વિગતો દાખલ કરો.</p>
+        <label for="loginId">Login ID</label>
+        <input id="loginId" name="id" autocomplete="username" required placeholder="Login ID" />
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required placeholder="Password" />
+        <p id="loginError" class="login-error" role="alert"></p>
+        <button class="primary-btn login-submit" id="loginSubmit" type="submit">લૉગિન કરો →</button>
+      </form>
+    </section>
+    <section id="nameView" class="login-wrap hidden">
+      <form id="nameForm" class="login-card"><div class="login-mark">D</div><span class="eyebrow">STUDENT PROFILE</span><h1>તમારું નામ લખો</h1><p>આ જ નામથી ફરી આવશો તો તમારો જૂનો Progress મળશે.</p><label for="studentName">વિદ્યાર્થીનું નામ</label><input id="studentName" required maxlength="40" placeholder="તમારું નામ"/><p id="nameError" class="login-error" role="alert"></p><button class="primary-btn login-submit">આગળ વધો →</button></form>
+    </section>
+    <section id="adminLoginView" class="login-wrap hidden"><form id="adminLoginForm" class="login-card"><div class="login-mark">A</div><span class="eyebrow">ADMIN ACCESS</span><h1>Admin Login</h1><label for="adminId">Admin ID</label><input id="adminId" required/><label for="adminPassword">Password</label><input id="adminPassword" type="password" required/><p id="adminError" class="login-error"></p><button class="primary-btn login-submit">Admin ખોલો →</button></form></section>
+    <section id="adminView" class="hidden"><div class="section-heading"><div><span class="eyebrow">ADMIN DASHBOARD</span><h2>વિદ્યાર્થીઓનું પરિણામ</h2><p>બધા નામ અને પૂર્ણ થયેલા ટેસ્ટનો રેકોર્ડ.</p></div><button class="secondary-btn" id="adminRefresh">Refresh ↻</button></div><div id="adminSummary" class="notice"></div><div id="adminTable"></div><button class="back-link" id="adminLogout">← Logout</button></section>
+    <section id="homeView" class="hidden">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="spark">✦</span> તમારી તૈયારીને આપો નવી દિશા</div>
+          <h1>CCE 2 માટે<br><em>સ્માર્ટ મોક ટેસ્ટ.</em></h1>
+          <p>દરેક ટેસ્ટમાં 50 રેન્ડમ MCQ. પ્રેક્ટિસ કરો, તમારો સ્કોર જુઓ અને તમારી તૈયારીને વધુ મજબૂત બનાવો.</p>
+          <div class="hero-stats">
+            <div><strong id="totalQuestions">—</strong><span>પ્રશ્નો ઉપલબ્ધ</span></div>
+            <div><strong>50</strong><span>પ્રશ્નો પ્રતિ ટેસ્ટ</span></div>
+            <div><strong id="totalTests">—</strong><span>મોક ટેસ્ટ</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="glass-card"><div class="card-top"><span>MOCK TEST</span><span class="live-dot"></span></div><div class="big-number">50<span> MCQ</span></div><div class="mini-line"></div><div class="mini-line short"></div><div class="progress-demo"><i></i></div><div class="card-foot"><span>CCE 2 • GUJARATI</span><b>તમારી સફળતા ✦</b></div></div>
+          <div class="float-chip chip-one">✓ યોગ્ય જવાબ</div><div class="float-chip chip-two">✦ પ્રેક્ટિસ મોડ</div>
+        </div>
+      </div>
+      <div class="section-heading"><div><span class="eyebrow">PRACTICE ZONE</span><h2>તમારો ટેસ્ટ પસંદ કરો</h2><p>દરેક ટેસ્ટ માટે નવા રેન્ડમ 50 પ્રશ્નો તૈયાર થશે.</p></div><div class="test-count" id="testCount">— TESTS</div></div>
+      <div class="test-grid" id="testGrid"></div>
+      <div class="notice"><span>ⓘ</span><p><b>નોંધ:</b> દરેક ટેસ્ટમાં 50 પ્રશ્નો છે. પ્રશ્નો આપેલા PDFમાંથી લેવામાં આવ્યા છે. પ્રશ્ન ઉપલબ્ધ ન હોય તો PDFમાં રહેલી મૂળ અંગ્રેજી ભાષા દેખાઈ શકે છે.</p></div>
+    </section>
+
+    <section id="quizView" class="hidden">
+      <div class="quiz-head">
+        <button class="back-link" id="backToTests">← ટેસ્ટ યાદી</button>
+        <div class="quiz-title"><span class="eyebrow">DEV LEARNING • CCE 2</span><h2 id="quizName">ટેસ્ટ 1</h2></div>
+        <div class="quiz-meta"><span id="answeredCount">0 / 50 જવાબ આપ્યા</span><span class="timer-badge">● પ્રેક્ટિસ મોડ</span></div>
+      </div>
+      <div class="progress-track"><div id="progressFill"></div></div>
+      <div class="quiz-layout">
+        <article class="question-panel">
+          <div class="question-top"><span class="question-number" id="questionNumber">પ્રશ્ન 01 / 50</span><span class="subject-tag" id="subjectTag">વિષય</span></div>
+          <h3 id="questionText"></h3>
+          <div class="options" id="options"></div>
+          <div class="question-nav"><button class="secondary-btn" id="prevBtn">← પાછલો</button><span id="currentPosition">1 of 50</span><button class="primary-btn" id="nextBtn">આગળ →</button></div>
+        </article>
+        <aside class="palette-panel">
+          <div class="palette-heading"><div><b>પ્રશ્ન પેલેટ</b><small>પ્રશ્ન પર ક્લિક કરીને જાઓ</small></div><span class="palette-icon">▦</span></div>
+          <div class="legend"><span><i class="legend-done"></i> જવાબ આપ્યો</span><span><i class="legend-current"></i> હાલનો</span></div>
+          <div class="palette" id="palette"></div>
+          <div class="palette-summary"><span>જવાબ આપ્યા</span><b id="paletteAnswered">0 / 50</b></div>
+          <button class="submit-btn" id="submitBtn">ટેસ્ટ સબમિટ કરો <span>→</span></button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="resultView" class="hidden">
+      <div class="result-header"><span class="eyebrow">TEST COMPLETED</span><h1>શાબાશ! ટેસ્ટ પૂર્ણ થયો.</h1><p id="resultSubtitle">તમારું પરિણામ અહીં છે.</p></div>
+      <div class="result-card">
+        <div class="score-ring" id="scoreRing"><div><strong id="scorePercent">0%</strong><span>તમારો સ્કોર</span></div></div>
+        <div class="score-details"><span class="eyebrow" id="resultTestName">ટેસ્ટ 1</span><h2 id="scoreText">0 / 50</h2><p>કુલ ગુણમાંથી મેળવેલા ગુણ</p><div class="result-stats"><div class="correct-stat"><b id="correctCount">0</b><span>સાચા જવાબ</span></div><div class="wrong-stat"><b id="wrongCount">0</b><span>ખોટા જવાબ</span></div><div class="skip-stat"><b id="skipCount">0</b><span>બાકી પ્રશ્નો</span></div></div></div>
+      </div>
+      <div class="result-actions"><button class="primary-btn" id="reviewBtn">જવાબોની સમીક્ષા કરો →</button><button class="secondary-btn" id="retryBtn">ફરીથી ટેસ્ટ આપો ↻</button><button class="back-link" id="resultHomeBtn">હોમ પર જાઓ</button></div>
+      <div id="reviewArea" class="review-area hidden"><div class="section-heading"><div><span class="eyebrow">ANSWER REVIEW</span><h2>જવાબોની સમીક્ષા</h2></div></div><div id="reviewList"></div></div>
+    </section>
+  </main>
+  <footer><span class="footer-brand">DEV LEARNING</span><span>CCE 2 • તમારી મહેનત, તમારી સફળતા.</span><span>Made for learners ✦</span></footer>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
